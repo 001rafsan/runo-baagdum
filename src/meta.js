@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Baagdum say and look like
 const BIG = { D: 'DHOL', T: 'TAAL', B: 'BOL', X: 'MISS' }, SUB = { D: 'ঢোল', T: 'তাল', B: 'বোল', X: 'ভুল তাল' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'baagdum', motif: 'beat', start: 'ঢোল বাজাও', line: 'তাল ধরো, সবার আগে হাত খালি করো', vars: { hot: '#ffb21f', ink: '#2a0a00', r: '18px', skew: '0deg' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffb84a', glow: [1, 0.45, 0.12], core: [1, 0.85, 0.5] },
   key: 'baagdum', tag: 'BAAGDUM', top: 'DRUM · MEMORY', piece: 'বোল',
   showcase: [['r', 'D'], ['b', 'T'], ['g', 'B'], ['y', 'D'], ['p', 'T'], ['r', 'B'], ['b', 'X'], ['g', 'D'], ['y', 'T'], ['x', 'back']],
   toss: [['r', 'D'], ['b', 'T'], ['g', 'B'], ['y', 'X'], ['p', 'D'], ['o', 'T'], ['g', 'B'], ['b', 'D']],
